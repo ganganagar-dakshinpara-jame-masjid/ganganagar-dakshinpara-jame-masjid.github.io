@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ganganagar-dakshinpara-jame-masjid.github.io/sitemap.xml
